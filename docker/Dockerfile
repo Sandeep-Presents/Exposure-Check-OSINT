@@ -9,7 +9,7 @@
 # Run:    docker run -p 8080:80 -v ec-storage:/var/www/html/storage exposure-check-osint
 # =============================================================================
 
-FROM php:8.5-apache
+FROM php:8.6-apache
 
 LABEL org.opencontainers.image.title="Exposure-Check-OSINT"
 LABEL org.opencontainers.image.description="Self-hosted personal exposure checker (email/username/phone/password/IP) — 26 keyless OSINT sources, no AI"
